@@ -1,5 +1,9 @@
 # 🛒 BigMart Sales Customer Segmentation
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&labelColor=2b2b2b&logo=scikitlearn&logoColor=white" alt="scikit--learn">
+<img src="https://img.shields.io/badge/Clustering-7c3aed?style=flat-square&labelColor=2b2b2b" alt="Clustering"></p>
+
 ## 📌 Project Overview
 This project focuses on customer segmentation using unsupervised machine learning techniques.  
 The goal is to identify meaningful patterns and group similar sales behaviors together to generate business insights.
